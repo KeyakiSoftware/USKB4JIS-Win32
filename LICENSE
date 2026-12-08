@@ -1,0 +1,41 @@
+USkey4JIS 使用許諾 / License
+
+Copyright (c) 2026 Keyaki Software. All rights reserved.
+
+== 日本語 ==
+
+USkey4JIS（以下「本ソフトウェア」）の著作権は Keyaki Software に帰属します。
+
+1. 本ソフトウェアは無料で使用できます。個人・法人、私用・業務用を問いません。
+2. 本ソフトウェアの再配布（ウェブサイトへの掲載、雑誌・ディスクへの収録などを含む）
+   には、事前に Keyaki Software の許可が必要です。入手先は公式の配布場所
+   （https://github.com/KeyakiSoftware/USKB4JIS-Win32 および Microsoft Store）としてください。
+   なお、組織内の PC に導入するための複製は再配布に当たりません。
+3. 本ソフトウェアを改変すること、および法令で認められる場合を除き、
+   逆アセンブル・逆コンパイルなどのリバースエンジニアリングを行うことはできません。
+4. 本ソフトウェアは「現状のまま」提供され、明示・黙示を問わず、いかなる保証もありません。
+   本ソフトウェアの使用または使用できないことによって生じたいかなる損害についても、
+   Keyaki Software は責任を負いません。
+5. この使用許諾は予告なく変更することがあります。変更後の使用許諾は、
+   変更後に入手したバージョンに適用されます。
+
+== English ==
+
+USkey4JIS ("the Software") is copyright Keyaki Software.
+
+1. You may use the Software free of charge, for personal or business use,
+   as an individual or an organization.
+2. Redistributing the Software (including posting it on websites or
+   including it on magazines or discs) requires prior permission from
+   Keyaki Software. Please obtain it from the official sources
+   (https://github.com/KeyakiSoftware/USKB4JIS-Win32 and the Microsoft Store).
+   Copying it to install on an organization's own PCs is not redistribution.
+3. You may not modify the Software, nor reverse engineer, decompile or
+   disassemble it, except to the extent that applicable law permits.
+4. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED. IN NO EVENT SHALL KEYAKI SOFTWARE BE LIABLE FOR ANY DAMAGES
+   ARISING FROM THE USE OF, OR INABILITY TO USE, THE SOFTWARE.
+5. These terms may change without notice. Changed terms apply to versions
+   obtained after the change.
+
+If the Japanese and English texts differ, the Japanese text prevails.
