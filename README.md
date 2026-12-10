@@ -1,6 +1,8 @@
-# USkey4JIS
+# USkey4JIS：日本語キーボード設定の Windows で US 配列（英語配列）キーボードを刻印どおりに使う無料ツール
 
 **US 配列のキーボードを、刻印どおりに。**
+
+日本語版 Windows で US 配列（英語配列）のキーボードを使うと、Shift+2 で `"` が出るなど、記号がキーの刻印とずれてしまいます。USkey4JIS は、このずれを解消する無料のキー配列変換ツールです。
 
 Windows のキーボード設定を日本語（106/109 キー）のままにして、US 配列のキーボードで刻印どおりの記号を入力できるようにする、タスクトレイ常駐アプリです。Shift+2 で `@`、Shift+; で `:`、`[` `]` や `'` もキーに書かれたとおりに入力できます。
 
@@ -8,7 +10,7 @@ Windows のキーボード設定を日本語（106/109 キー）のままにし�
 
 [English](#english)
 
-![キーテスター: 押したキーと、刻印どおりに入力されるかをその場で確かめられます](docs/images/ja-keytester.png)
+![USkey4JIS のキーテスター：US キーボードで押したキーと、刻印どおりに入力されるかをその場で確かめられます](docs/images/ja-keytester.png)
 
 ## ダウンロード
 
@@ -27,9 +29,13 @@ Windows のキーボード設定を日本語（106/109 キー）のままにし�
 - **タスクトレイに常駐** — アイコンのクリックひとつでオン/オフ
 - **キーテスター** — 押したキーと、刻印どおりに入力されるかをその場で確認
 
-| 初回起動時の案内 | キーボードごとの切り替え |
+| 外付けの US キーボードだけを変換 | IME のオン/オフを好きなキーで |
 |---|---|
-| ![初回起動時の案内](docs/images/ja-welcome.png) | ![キーボードごとの切り替え](docs/images/ja-keyboards.png) |
+| ![キーボードごとの切り替え：ノート PC の内蔵 JIS キーボードはそのまま、外付けの US キーボードだけを変換](docs/images/ja-keyboards.png) | ![ホットキー：CapsLock や Alt の単押しで IME のオン/オフを切り替え](docs/images/ja-hotkeys.png) |
+
+| 初回起動時の案内 |
+|---|
+| ![初回起動時の案内：キーボード配列の確認と、IME のオン/オフに使うキーの選択](docs/images/ja-welcome.png) |
 
 ## 動作環境
 
@@ -119,7 +125,7 @@ Copyright (c) 2026 Keyaki Software. All rights reserved.
 
 <a id="english"></a>
 
-## English
+## English: use a US (ANSI) keyboard on Japanese Windows
 
 **Type what your US keyboard's keycaps say.**
 
@@ -127,7 +133,7 @@ USkey4JIS is a notification-area app that lets you keep Windows set to the Japan
 
 Using a laptop's built-in Japanese keyboard together with an external US keyboard? Only the keys typed on the US keyboard are remapped, with no need to switch Windows' settings.
 
-![Key tester](docs/images/en-keytester.png)
+![USkey4JIS key tester: check that your US keyboard types what its keycaps say](docs/images/en-keytester.png)
 
 ### Download
 
