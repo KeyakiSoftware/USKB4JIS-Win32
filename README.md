@@ -14,10 +14,19 @@ Windows のキーボード設定を日本語（106/109 キー）のままにし�
 
 ## ダウンロード
 
+### Microsoft Store 版（おすすめ）
+
+<a href="https://apps.microsoft.com/detail/9NH1DS2WTQ1C?hl=ja-jp&gl=JP&ocid=pdpshare"><img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Store から入手" width="200"></a>
+
+- 無料です。インストールも更新も自動で、署名の警告は出ません。
+- 管理者として実行しているアプリでは変換されません。必要な場合は、下の zip 版をお使いください。
+
+### zip 版（インストール不要）
+
 **[最新版をダウンロード（Releases）](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases/latest)** — `USkey4JIS_<バージョン>_x64.zip`
 
 - 無料です。インストーラーはありません（zip を展開して使います）。
-- Microsoft Store 版も準備中です。公開したらここでお知らせします。
+- 「管理者として再起動」を使うと、管理者として実行しているアプリでも変換できます。
 - このリポジトリは実行ファイルの配布用です。ソースコードは公開していません。
 
 ## 主な機能
@@ -44,7 +53,9 @@ Windows のキーボード設定を日本語（106/109 キー）のままにし�
   （日本語版 Windows の標準の設定です。違う場合はトレイアイコンが灰色になり、通知でお知らせします）
 - .NET などのランタイムを別途入れる必要はありません
 
-## インストール
+## インストール（zip 版）
+
+Microsoft Store 版は、[ストアのページ](https://apps.microsoft.com/detail/9NH1DS2WTQ1C?hl=ja-jp&gl=JP)からインストールするだけです。以下は zip 版の手順です。
 
 1. [Releases](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases/latest) から zip をダウンロードします。
 2. **zip を展開する前に**、zip を右クリック →「プロパティ」→ 下の「セキュリティ: 許可する」にチェック → OK。
@@ -56,7 +67,7 @@ Windows のキーボード設定を日本語（106/109 キー）のままにし�
 
 > **「Windows によって PC が保護されました」と表示されたら**
 > 署名のないアプリに対する Windows SmartScreen の警告です。「詳細情報」→「実行」で起動できます。
-> Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名のないアプリは起動できません。Microsoft Store 版の公開をお待ちください。
+> Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名のないアプリは起動できません。[Microsoft Store 版](https://apps.microsoft.com/detail/9NH1DS2WTQ1C?hl=ja-jp&gl=JP)をお使いください。
 
 ダウンロードしたファイルが本物かどうかは、Releases に書いてある SHA-256 と比べて確かめられます。
 
@@ -69,30 +80,34 @@ Get-FileHash .\USkey4JIS_1.0.0_x64.zip
 - **トレイアイコンを左クリック**: 変換のオン/オフ
 - **右クリック**: メニュー
   - US 配列として扱うキーボード（キーボードごとの切り替え）
-  - 管理者として再起動（下の「ご注意」を参照）
-  - Windows の起動時に開始
+  - 管理者として再起動（zip 版のみ。下の「ご注意」を参照）
+  - Windows の起動時に開始（Store 版では設定画面にあります）
   - 設定…（設定画面を開きます）
   - 終了
 - 起動中にもう一度 `uskey4jis.exe` を起動すると、設定画面が開きます。
 
 設定画面では、IME のオン/オフに使うキー（ホットキー）、変換するキーボード、変換しないアプリなどを変えられます。変更はすぐに反映されます。
 
-設定は `%LOCALAPPDATA%\USkey4JIS\settings.json` に保存されます。
+設定は `%LOCALAPPDATA%\USkey4JIS\settings.json` に保存されます（zip 版の場合）。
 
 ## ご注意
 
 - Windows のサインイン画面や、ユーザー アカウント制御（UAC）の確認画面では変換されません。
-- 管理者として実行しているアプリ（管理者のコマンドプロンプトなど）では、USkey4JIS も管理者として再起動したときだけ変換されます。トレイのメニューの「管理者として再起動」から再起動できます。
+- 管理者として実行しているアプリ（管理者のコマンドプロンプトなど）では、USkey4JIS も管理者として再起動したときだけ変換されます。トレイのメニューの「管理者として再起動」から再起動できます（zip 版のみ。Microsoft Store 版では、管理者として実行しているアプリでは変換されません）。
 - 他のキー配列変換ソフト（キー入れ替えツールなど）と同時に使うと、二重に変換されることがあります。どちらか一方を終了してください。
-- Microsoft Store 版を公開したあとは、zip 版と Store 版のどちらか一方だけをお使いください（設定は別々に保存されます）。
+- zip 版と Microsoft Store 版のどちらか一方だけをお使いください（設定は別々に保存されます）。
 
 ## アップデート
 
-自動更新はありません。新しいバージョンは [Releases](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases) で公開します（右上の「Watch」→「Custom」→「Releases」で通知を受け取れます）。
+Microsoft Store 版は自動で更新されます。
+
+zip 版に自動更新はありません。新しいバージョンは [Releases](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases) で公開します（右上の「Watch」→「Custom」→「Releases」で通知を受け取れます）。
 
 更新するときは、トレイのメニューから「終了」し、フォルダーの中身を新しいものに置き換えてから起動してください。設定はそのまま引き継がれます。
 
 ## アンインストール
+
+Microsoft Store 版は、Windows の「設定」→「アプリ」→「インストールされているアプリ」から削除します。zip 版は次の手順です。
 
 1. トレイのメニューで「Windows の起動時に開始」をオフにしてから「終了」します。
 2. `USkey4JIS` フォルダーを削除します。
@@ -137,7 +152,13 @@ Using a laptop's built-in Japanese keyboard together with an external US keyboar
 
 ### Download
 
-**[Latest release](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases/latest)** — `USkey4JIS_<version>_x64.zip`. Free; no installer. A Microsoft Store version is coming. This repository hosts the executables only; the source code is not public.
+**Microsoft Store (recommended)** — installs and updates automatically:
+
+<a href="https://apps.microsoft.com/detail/9NH1DS2WTQ1C"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
+
+**Zip version** — [latest release](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases/latest), `USkey4JIS_<version>_x64.zip`. Free; no installer. Choose this one if you need remapping in apps running as administrator, which the Store version does not support.
+
+This repository hosts the executables only; the source code is not public.
 
 ### Features
 
@@ -151,24 +172,24 @@ Using a laptop's built-in Japanese keyboard together with an external US keyboar
 
 Windows 10 version 2004 or later, or Windows 11 (x64; there is no ARM64 build), with the keyboard layout set to "Japanese keyboard (106/109 key)". No runtime to install.
 
-### Install
+### Install (zip version)
 
 1. Download the zip from [Releases](https://github.com/KeyakiSoftware/USKB4JIS-Win32/releases/latest).
 2. Before extracting it, right-click the zip → Properties → tick "Unblock" → OK (the executables are not code-signed).
 3. Put the extracted `USkey4JIS` folder where it will stay, e.g. `%LOCALAPPDATA%\Programs\USkey4JIS` ("Start with Windows" remembers this place).
 4. Start `uskey4jis.exe`. A "US" icon appears in the notification area; the first time, the settings window guides you through the setup.
 
-If Windows SmartScreen says "Windows protected your PC", choose "More info" → "Run anyway". With Smart App Control on (Windows 11), unsigned apps cannot run: please wait for the Microsoft Store version. You can check the download against the SHA-256 in the release notes with `Get-FileHash`.
+If Windows SmartScreen says "Windows protected your PC", choose "More info" → "Run anyway". With Smart App Control on (Windows 11), unsigned apps cannot run: please use the [Microsoft Store version](https://apps.microsoft.com/detail/9NH1DS2WTQ1C). You can check the download against the SHA-256 in the release notes with `Get-FileHash`.
 
 ### Use
 
-Left-click the icon to turn remapping on/off. Right-click it for the menu: keyboards to remap, restart as administrator, start with Windows, settings, exit. Settings are kept in `%LOCALAPPDATA%\USkey4JIS\settings.json`.
+Left-click the icon to turn remapping on/off. Right-click it for the menu: keyboards to remap, restart as administrator (zip version only), start with Windows (in the settings window in the Store version), settings, exit. The zip version keeps its settings in `%LOCALAPPDATA%\USkey4JIS\settings.json`.
 
-Notes: keys are not remapped on the sign-in screen or User Account Control prompts. In apps running as administrator, keys are remapped only after USkey4JIS is restarted as administrator too (from its menu). Don't run it together with another key remapper.
+Notes: keys are not remapped on the sign-in screen or User Account Control prompts. In apps running as administrator, keys are remapped only after USkey4JIS is restarted as administrator too (from its menu; zip version only). Use either the zip version or the Store version, not both. Don't run it together with another key remapper.
 
 ### Update / uninstall
 
-There are no automatic updates: watch this repository's releases. To update, exit USkey4JIS from its menu, replace the folder's contents, and start it again; settings are kept. To uninstall, turn off "Start with Windows", exit, and delete the folder (and `%LOCALAPPDATA%\USkey4JIS` to remove the settings).
+The Microsoft Store version updates automatically and is uninstalled from Windows Settings > Apps. For the zip version there are no automatic updates: watch this repository's releases. To update, exit USkey4JIS from its menu, replace the folder's contents, and start it again; settings are kept. To uninstall, turn off "Start with Windows", exit, and delete the folder (and `%LOCALAPPDATA%\USkey4JIS` to remove the settings).
 
 ### Privacy
 
