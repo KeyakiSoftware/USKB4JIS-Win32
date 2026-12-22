@@ -72,7 +72,7 @@ Microsoft Store 版は、[ストアのページ](https://apps.microsoft.com/deta
 ダウンロードしたファイルが本物かどうかは、Releases に書いてある SHA-256 と比べて確かめられます。
 
 ```powershell
-Get-FileHash .\USkey4JIS_1.0.0_x64.zip
+Get-FileHash .\USkey4JIS_*_x64.zip
 ```
 
 ## 使い方
@@ -84,7 +84,7 @@ Get-FileHash .\USkey4JIS_1.0.0_x64.zip
   - Windows の起動時に開始（Store 版では設定画面にあります）
   - 設定…（設定画面を開きます）
   - 終了
-- 起動中にもう一度 `uskey4jis.exe` を起動すると、設定画面が開きます。
+- 起動中にもう一度 `uskey4jis.exe` を起動すると、設定画面が開きます。Windows の起動時に自動で開始したときは、トレイアイコンだけが出ます。
 
 設定画面では、IME のオン/オフに使うキー（ホットキー）、変換するキーボード、変換しないアプリなどを変えられます。変更はすぐに反映されます。
 
